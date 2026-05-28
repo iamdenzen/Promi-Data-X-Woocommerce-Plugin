@@ -3,7 +3,7 @@
 Plugin Name: CX Promi Data X Woo
 Description: Promidata importer and sync engine for WooCommerce.
 Version: 1.0
-Author: Creatricx
+Author: Usama Dev
 */
 
 defined('ABSPATH') || exit;
