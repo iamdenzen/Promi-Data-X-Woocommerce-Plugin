@@ -36,7 +36,7 @@ This plugin is designed for businesses that need deeper integration between WooC
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/your-username/promi-data-x-woo.git
+   git clone https://github.com/iamdenzen/promi-data-x-woo.git
    ```
 
 2. Upload the plugin to:
