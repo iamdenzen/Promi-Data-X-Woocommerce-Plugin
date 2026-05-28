@@ -1,0 +1,4 @@
+.cx-box{ border-radius:6px; padding:25px 15px; border:1px solid #ccc; margin-top:15px; margin-bottom:15px; }
+	h3{ margin-top:0; }
+	.cx-logs-wrapper{ max-height:140px; background:#fff; padding:10px; overflow-y:auto; }
+	.cx-logs-wrapper:empty{ display:none; }
